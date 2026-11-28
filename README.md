@@ -6,7 +6,7 @@
 
 ## Using the app
 
-- **Online:** once GitHub Pages is turned on (repo **Settings > Pages > Source: GitHub Actions**), the app is published from `main` to `https://rfink1972.github.io/iTIMS/`.
+- **Online:** the app is published at `https://intristic.net/iTIMS/` from the `iTIMS/` folder of the website repo. After a change here, copy `app/` into that folder again.
 - **Install it:** on iPhone open it in Safari, tap **Share**, then **Add to Home Screen**. On Android open it in Chrome, tap **⋮**, then **Install app**. On a PC, click the install icon in the Chrome or Edge address bar.
 - **Try it with sample data:** on the empty dashboard click **Load sample devices** (or Settings > Sample data).
 - **Your data stays on the device you use.** Make a backup from **Settings > Backup** and keep it somewhere safe; restore it on another device the same way.
@@ -21,7 +21,6 @@
 | `app/js/store.js`, `app/js/db.js` | Data rules (asset numbers, validation, change log, due dates) and on-device storage (IndexedDB) |
 | `app/js/views/` | Dashboard, device page, add/edit form, photos, floorplan, reports, labels, QR scanner, CSV import/export, settings |
 | `app/sw.js`, `app/manifest.webmanifest` | Offline support and install details |
-| `.github/workflows/pages.yml` | Publishes `app/` to GitHub Pages on every change to `main` |
 
 ## What's here
 
